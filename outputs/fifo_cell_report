@@ -1,0 +1,472 @@
+Information: Updating graph... (UID-83)
+ 
+****************************************
+Report : cell
+Design : fifo
+Version: T-2022.03-SP5
+Date   : Thu Dec 31 04:40:07 2026
+****************************************
+
+Attributes:
+    b - black box (unknown)
+    h - hierarchical
+    n - noncombinational
+    r - removable
+    u - contains unmapped logic
+
+Cell                      Reference       Library             Area  Attributes
+--------------------------------------------------------------------------------
+U363                      MUX21L          lsi_10k         3.000000  
+U364                      MUX21L          lsi_10k         3.000000  
+U365                      MUX21L          lsi_10k         3.000000  
+U366                      MUX21L          lsi_10k         3.000000  
+U367                      MUX21L          lsi_10k         3.000000  
+U368                      MUX21L          lsi_10k         3.000000  
+U369                      MUX21L          lsi_10k         3.000000  
+U370                      MUX21L          lsi_10k         3.000000  
+U371                      ND2             lsi_10k         1.000000  
+U372                      NR2             lsi_10k         1.000000  
+U373                      ND2             lsi_10k         1.000000  
+U374                      NR2             lsi_10k         1.000000  
+U375                      AO2             lsi_10k         2.000000  
+U376                      ND2             lsi_10k         1.000000  
+U377                      NR2             lsi_10k         1.000000  
+U378                      ND2             lsi_10k         1.000000  
+U379                      NR2             lsi_10k         1.000000  
+U380                      AO2             lsi_10k         2.000000  
+U381                      NR2             lsi_10k         1.000000  
+U382                      NR2             lsi_10k         1.000000  
+U383                      AO2             lsi_10k         2.000000  
+U384                      NR2             lsi_10k         1.000000  
+U385                      NR2             lsi_10k         1.000000  
+U386                      AO2             lsi_10k         2.000000  
+U387                      ND4             lsi_10k         2.000000  
+U388                      AO2             lsi_10k         2.000000  
+U389                      AO2             lsi_10k         2.000000  
+U390                      AO2             lsi_10k         2.000000  
+U391                      AO2             lsi_10k         2.000000  
+U392                      ND4             lsi_10k         2.000000  
+U393                      AO2             lsi_10k         2.000000  
+U394                      AO2             lsi_10k         2.000000  
+U395                      AO2             lsi_10k         2.000000  
+U396                      AO2             lsi_10k         2.000000  
+U397                      AO2             lsi_10k         2.000000  
+U398                      ND4             lsi_10k         2.000000  
+U399                      AO2             lsi_10k         2.000000  
+U400                      AO2             lsi_10k         2.000000  
+U401                      AO2             lsi_10k         2.000000  
+U402                      AO2             lsi_10k         2.000000  
+U403                      ND4             lsi_10k         2.000000  
+U404                      AO2             lsi_10k         2.000000  
+U405                      AO2             lsi_10k         2.000000  
+U406                      AO2             lsi_10k         2.000000  
+U407                      AO2             lsi_10k         2.000000  
+U408                      AO2             lsi_10k         2.000000  
+U409                      ND4             lsi_10k         2.000000  
+U410                      AO2             lsi_10k         2.000000  
+U411                      AO2             lsi_10k         2.000000  
+U412                      AO2             lsi_10k         2.000000  
+U413                      AO2             lsi_10k         2.000000  
+U414                      ND4             lsi_10k         2.000000  
+U415                      AO2             lsi_10k         2.000000  
+U416                      AO2             lsi_10k         2.000000  
+U417                      AO2             lsi_10k         2.000000  
+U418                      AO2             lsi_10k         2.000000  
+U419                      AO2             lsi_10k         2.000000  
+U420                      ND4             lsi_10k         2.000000  
+U421                      AO2             lsi_10k         2.000000  
+U422                      AO2             lsi_10k         2.000000  
+U423                      AO2             lsi_10k         2.000000  
+U424                      AO2             lsi_10k         2.000000  
+U425                      ND4             lsi_10k         2.000000  
+U426                      AO2             lsi_10k         2.000000  
+U427                      AO2             lsi_10k         2.000000  
+U428                      AO2             lsi_10k         2.000000  
+U429                      AO2             lsi_10k         2.000000  
+U430                      AO2             lsi_10k         2.000000  
+U431                      ND4             lsi_10k         2.000000  
+U432                      AO2             lsi_10k         2.000000  
+U433                      AO2             lsi_10k         2.000000  
+U434                      AO2             lsi_10k         2.000000  
+U435                      AO2             lsi_10k         2.000000  
+U436                      ND4             lsi_10k         2.000000  
+U437                      AO2             lsi_10k         2.000000  
+U438                      AO2             lsi_10k         2.000000  
+U439                      AO2             lsi_10k         2.000000  
+U440                      AO2             lsi_10k         2.000000  
+U441                      AO2             lsi_10k         2.000000  
+U442                      ND4             lsi_10k         2.000000  
+U443                      AO2             lsi_10k         2.000000  
+U444                      AO2             lsi_10k         2.000000  
+U445                      AO2             lsi_10k         2.000000  
+U446                      AO2             lsi_10k         2.000000  
+U447                      ND4             lsi_10k         2.000000  
+U448                      AO2             lsi_10k         2.000000  
+U449                      AO2             lsi_10k         2.000000  
+U450                      AO2             lsi_10k         2.000000  
+U451                      AO2             lsi_10k         2.000000  
+U452                      AO2             lsi_10k         2.000000  
+U453                      ND4             lsi_10k         2.000000  
+U454                      AO2             lsi_10k         2.000000  
+U455                      AO2             lsi_10k         2.000000  
+U456                      AO2             lsi_10k         2.000000  
+U457                      AO2             lsi_10k         2.000000  
+U458                      ND4             lsi_10k         2.000000  
+U459                      AO2             lsi_10k         2.000000  
+U460                      AO2             lsi_10k         2.000000  
+U461                      AO2             lsi_10k         2.000000  
+U462                      AO2             lsi_10k         2.000000  
+U463                      AO2             lsi_10k         2.000000  
+U464                      ND4             lsi_10k         2.000000  
+U465                      AO2             lsi_10k         2.000000  
+U466                      AO2             lsi_10k         2.000000  
+U467                      AO2             lsi_10k         2.000000  
+U468                      AO2             lsi_10k         2.000000  
+U469                      ND4             lsi_10k         2.000000  
+U470                      AO2             lsi_10k         2.000000  
+U471                      EN              lsi_10k         3.000000  
+U472                      ND2             lsi_10k         1.000000  
+U473                      EN              lsi_10k         3.000000  
+U474                      NR3             lsi_10k         2.000000  
+U475                      EO              lsi_10k         3.000000  
+U476                      NR2             lsi_10k         1.000000  
+U477                      MUX21L          lsi_10k         3.000000  
+U478                      MUX21L          lsi_10k         3.000000  
+U479                      MUX21L          lsi_10k         3.000000  
+U480                      MUX21L          lsi_10k         3.000000  
+U481                      MUX21L          lsi_10k         3.000000  
+U482                      MUX21L          lsi_10k         3.000000  
+U483                      MUX21L          lsi_10k         3.000000  
+U484                      MUX21L          lsi_10k         3.000000  
+U485                      ND2             lsi_10k         1.000000  
+U486                      MUX21L          lsi_10k         3.000000  
+U487                      MUX21L          lsi_10k         3.000000  
+U488                      MUX21L          lsi_10k         3.000000  
+U489                      MUX21L          lsi_10k         3.000000  
+U490                      MUX21L          lsi_10k         3.000000  
+U491                      MUX21L          lsi_10k         3.000000  
+U492                      MUX21L          lsi_10k         3.000000  
+U493                      MUX21L          lsi_10k         3.000000  
+U494                      ND2             lsi_10k         1.000000  
+U495                      MUX21L          lsi_10k         3.000000  
+U496                      MUX21L          lsi_10k         3.000000  
+U497                      MUX21L          lsi_10k         3.000000  
+U498                      MUX21L          lsi_10k         3.000000  
+U499                      MUX21L          lsi_10k         3.000000  
+U500                      MUX21L          lsi_10k         3.000000  
+U501                      MUX21L          lsi_10k         3.000000  
+U502                      MUX21L          lsi_10k         3.000000  
+U503                      ND2             lsi_10k         1.000000  
+U504                      MUX21L          lsi_10k         3.000000  
+U505                      MUX21L          lsi_10k         3.000000  
+U506                      MUX21L          lsi_10k         3.000000  
+U507                      MUX21L          lsi_10k         3.000000  
+U508                      MUX21L          lsi_10k         3.000000  
+U509                      MUX21L          lsi_10k         3.000000  
+U510                      MUX21L          lsi_10k         3.000000  
+U511                      MUX21L          lsi_10k         3.000000  
+U512                      ND2             lsi_10k         1.000000  
+U513                      IV              lsi_10k         1.000000  
+U514                      MUX21L          lsi_10k         3.000000  
+U515                      MUX21L          lsi_10k         3.000000  
+U516                      MUX21L          lsi_10k         3.000000  
+U517                      MUX21L          lsi_10k         3.000000  
+U518                      MUX21L          lsi_10k         3.000000  
+U519                      MUX21L          lsi_10k         3.000000  
+U520                      MUX21L          lsi_10k         3.000000  
+U521                      MUX21L          lsi_10k         3.000000  
+U522                      NR2             lsi_10k         1.000000  
+U523                      MUX21L          lsi_10k         3.000000  
+U524                      MUX21L          lsi_10k         3.000000  
+U525                      MUX21L          lsi_10k         3.000000  
+U526                      MUX21L          lsi_10k         3.000000  
+U527                      MUX21L          lsi_10k         3.000000  
+U528                      MUX21L          lsi_10k         3.000000  
+U529                      MUX21L          lsi_10k         3.000000  
+U530                      MUX21L          lsi_10k         3.000000  
+U531                      NR2             lsi_10k         1.000000  
+U532                      MUX21L          lsi_10k         3.000000  
+U533                      MUX21L          lsi_10k         3.000000  
+U534                      MUX21L          lsi_10k         3.000000  
+U535                      MUX21L          lsi_10k         3.000000  
+U536                      MUX21L          lsi_10k         3.000000  
+U537                      MUX21L          lsi_10k         3.000000  
+U538                      MUX21L          lsi_10k         3.000000  
+U539                      MUX21L          lsi_10k         3.000000  
+U540                      NR2             lsi_10k         1.000000  
+U541                      IV              lsi_10k         1.000000  
+U542                      NR2             lsi_10k         1.000000  
+U543                      MUX21L          lsi_10k         3.000000  
+U544                      MUX21L          lsi_10k         3.000000  
+U545                      MUX21L          lsi_10k         3.000000  
+U546                      MUX21L          lsi_10k         3.000000  
+U547                      MUX21L          lsi_10k         3.000000  
+U548                      MUX21L          lsi_10k         3.000000  
+U549                      MUX21L          lsi_10k         3.000000  
+U550                      MUX21L          lsi_10k         3.000000  
+U551                      NR2             lsi_10k         1.000000  
+U552                      ND2             lsi_10k         1.000000  
+U553                      MUX21L          lsi_10k         3.000000  
+U554                      MUX21L          lsi_10k         3.000000  
+U555                      MUX21L          lsi_10k         3.000000  
+U556                      MUX21L          lsi_10k         3.000000  
+U557                      MUX21L          lsi_10k         3.000000  
+U558                      MUX21L          lsi_10k         3.000000  
+U559                      MUX21L          lsi_10k         3.000000  
+U560                      MUX21L          lsi_10k         3.000000  
+U561                      ND2             lsi_10k         1.000000  
+U562                      MUX21L          lsi_10k         3.000000  
+U563                      MUX21L          lsi_10k         3.000000  
+U564                      MUX21L          lsi_10k         3.000000  
+U565                      MUX21L          lsi_10k         3.000000  
+U566                      MUX21L          lsi_10k         3.000000  
+U567                      MUX21L          lsi_10k         3.000000  
+U568                      MUX21L          lsi_10k         3.000000  
+U569                      MUX21L          lsi_10k         3.000000  
+U570                      ND2             lsi_10k         1.000000  
+U571                      NR2             lsi_10k         1.000000  
+U572                      MUX21L          lsi_10k         3.000000  
+U573                      MUX21L          lsi_10k         3.000000  
+U574                      MUX21L          lsi_10k         3.000000  
+U575                      MUX21L          lsi_10k         3.000000  
+U576                      MUX21L          lsi_10k         3.000000  
+U577                      MUX21L          lsi_10k         3.000000  
+U578                      MUX21L          lsi_10k         3.000000  
+U579                      MUX21L          lsi_10k         3.000000  
+U580                      ND2             lsi_10k         1.000000  
+U581                      MUX21L          lsi_10k         3.000000  
+U582                      MUX21L          lsi_10k         3.000000  
+U583                      MUX21L          lsi_10k         3.000000  
+U584                      MUX21L          lsi_10k         3.000000  
+U585                      MUX21L          lsi_10k         3.000000  
+U586                      MUX21L          lsi_10k         3.000000  
+U587                      MUX21L          lsi_10k         3.000000  
+U588                      MUX21L          lsi_10k         3.000000  
+U589                      ND2             lsi_10k         1.000000  
+U590                      IV              lsi_10k         1.000000  
+U591                      MUX21L          lsi_10k         3.000000  
+U592                      MUX21L          lsi_10k         3.000000  
+U593                      MUX21L          lsi_10k         3.000000  
+U594                      MUX21L          lsi_10k         3.000000  
+U595                      MUX21L          lsi_10k         3.000000  
+U596                      MUX21L          lsi_10k         3.000000  
+U597                      MUX21L          lsi_10k         3.000000  
+U598                      MUX21L          lsi_10k         3.000000  
+U599                      NR2             lsi_10k         1.000000  
+U600                      MUX21L          lsi_10k         3.000000  
+U601                      MUX21L          lsi_10k         3.000000  
+U602                      MUX21L          lsi_10k         3.000000  
+U603                      MUX21L          lsi_10k         3.000000  
+U604                      MUX21L          lsi_10k         3.000000  
+U605                      MUX21L          lsi_10k         3.000000  
+U606                      MUX21L          lsi_10k         3.000000  
+U607                      MUX21L          lsi_10k         3.000000  
+U608                      NR2             lsi_10k         1.000000  
+U609                      MUX21L          lsi_10k         3.000000  
+U610                      MUX21L          lsi_10k         3.000000  
+U611                      MUX21L          lsi_10k         3.000000  
+U612                      MUX21L          lsi_10k         3.000000  
+U613                      MUX21L          lsi_10k         3.000000  
+U614                      MUX21L          lsi_10k         3.000000  
+U615                      MUX21L          lsi_10k         3.000000  
+U616                      MUX21L          lsi_10k         3.000000  
+U617                      NR2             lsi_10k         1.000000  
+U618                      IV              lsi_10k         1.000000  
+U619                      NR2             lsi_10k         1.000000  
+U620                      MUX21L          lsi_10k         3.000000  
+U621                      IV              lsi_10k         1.000000  
+U622                      MUX21L          lsi_10k         3.000000  
+U623                      IV              lsi_10k         1.000000  
+U624                      MUX21L          lsi_10k         3.000000  
+U625                      IV              lsi_10k         1.000000  
+U626                      MUX21L          lsi_10k         3.000000  
+U627                      IV              lsi_10k         1.000000  
+U628                      MUX21L          lsi_10k         3.000000  
+U629                      IV              lsi_10k         1.000000  
+U630                      MUX21L          lsi_10k         3.000000  
+U631                      IV              lsi_10k         1.000000  
+U632                      MUX21L          lsi_10k         3.000000  
+U633                      IV              lsi_10k         1.000000  
+U634                      MUX21L          lsi_10k         3.000000  
+U635                      NR2             lsi_10k         1.000000  
+U636                      ND2             lsi_10k         1.000000  
+U637                      ND2             lsi_10k         1.000000  
+U638                      IV              lsi_10k         1.000000  
+U639                      EN              lsi_10k         3.000000  
+U640                      EN              lsi_10k         3.000000  
+U641                      AO7             lsi_10k         2.000000  
+U642                      ND2             lsi_10k         1.000000  
+U643                      ND2             lsi_10k         1.000000  
+U644                      ND2             lsi_10k         1.000000  
+U645                      MUX21L          lsi_10k         3.000000  
+U646                      NR2             lsi_10k         1.000000  
+U647                      IV              lsi_10k         1.000000  
+U648                      NR2             lsi_10k         1.000000  
+U649                      NR4             lsi_10k         2.000000  
+U650                      IV              lsi_10k         1.000000  
+U651                      IV              lsi_10k         1.000000  
+U652                      NR2             lsi_10k         1.000000  
+U653                      EN              lsi_10k         3.000000  
+U654                      EN              lsi_10k         3.000000  
+U655                      NR2             lsi_10k         1.000000  
+U656                      ND2             lsi_10k         1.000000  
+U657                      EO              lsi_10k         3.000000  
+U658                      ND4             lsi_10k         2.000000  
+U659                      NR2             lsi_10k         1.000000  
+U660                      IV              lsi_10k         1.000000  
+U661                      NR4             lsi_10k         2.000000  
+U662                      EO              lsi_10k         3.000000  
+U663                      EO              lsi_10k         3.000000  
+U664                      ND2             lsi_10k         1.000000  
+U665                      EN              lsi_10k         3.000000  
+U666                      EN              lsi_10k         3.000000  
+U667                      EO              lsi_10k         3.000000  
+data_out_reg[0]           FD2S            lsi_10k         10.000000 n
+data_out_reg[1]           FD2S            lsi_10k         10.000000 n
+data_out_reg[2]           FD2S            lsi_10k         10.000000 n
+data_out_reg[3]           FD2S            lsi_10k         10.000000 n
+data_out_reg[4]           FD2S            lsi_10k         10.000000 n
+data_out_reg[5]           FD2S            lsi_10k         10.000000 n
+data_out_reg[6]           FD2S            lsi_10k         10.000000 n
+data_out_reg[7]           FD2S            lsi_10k         10.000000 n
+mem_reg[0][0]             FD1S            lsi_10k         9.000000  n
+mem_reg[0][1]             FD1S            lsi_10k         9.000000  n
+mem_reg[0][2]             FD1S            lsi_10k         9.000000  n
+mem_reg[0][3]             FD1S            lsi_10k         9.000000  n
+mem_reg[0][4]             FD1S            lsi_10k         9.000000  n
+mem_reg[0][5]             FD1S            lsi_10k         9.000000  n
+mem_reg[0][6]             FD1S            lsi_10k         9.000000  n
+mem_reg[0][7]             FD1S            lsi_10k         9.000000  n
+mem_reg[1][0]             FD1S            lsi_10k         9.000000  n
+mem_reg[1][1]             FD1S            lsi_10k         9.000000  n
+mem_reg[1][2]             FD1S            lsi_10k         9.000000  n
+mem_reg[1][3]             FD1S            lsi_10k         9.000000  n
+mem_reg[1][4]             FD1S            lsi_10k         9.000000  n
+mem_reg[1][5]             FD1S            lsi_10k         9.000000  n
+mem_reg[1][6]             FD1S            lsi_10k         9.000000  n
+mem_reg[1][7]             FD1S            lsi_10k         9.000000  n
+mem_reg[2][0]             FD1S            lsi_10k         9.000000  n
+mem_reg[2][1]             FD1S            lsi_10k         9.000000  n
+mem_reg[2][2]             FD1S            lsi_10k         9.000000  n
+mem_reg[2][3]             FD1S            lsi_10k         9.000000  n
+mem_reg[2][4]             FD1S            lsi_10k         9.000000  n
+mem_reg[2][5]             FD1S            lsi_10k         9.000000  n
+mem_reg[2][6]             FD1S            lsi_10k         9.000000  n
+mem_reg[2][7]             FD1S            lsi_10k         9.000000  n
+mem_reg[3][0]             FD1S            lsi_10k         9.000000  n
+mem_reg[3][1]             FD1S            lsi_10k         9.000000  n
+mem_reg[3][2]             FD1S            lsi_10k         9.000000  n
+mem_reg[3][3]             FD1S            lsi_10k         9.000000  n
+mem_reg[3][4]             FD1S            lsi_10k         9.000000  n
+mem_reg[3][5]             FD1S            lsi_10k         9.000000  n
+mem_reg[3][6]             FD1S            lsi_10k         9.000000  n
+mem_reg[3][7]             FD1S            lsi_10k         9.000000  n
+mem_reg[4][0]             FD1S            lsi_10k         9.000000  n
+mem_reg[4][1]             FD1S            lsi_10k         9.000000  n
+mem_reg[4][2]             FD1S            lsi_10k         9.000000  n
+mem_reg[4][3]             FD1S            lsi_10k         9.000000  n
+mem_reg[4][4]             FD1S            lsi_10k         9.000000  n
+mem_reg[4][5]             FD1S            lsi_10k         9.000000  n
+mem_reg[4][6]             FD1S            lsi_10k         9.000000  n
+mem_reg[4][7]             FD1S            lsi_10k         9.000000  n
+mem_reg[5][0]             FD1S            lsi_10k         9.000000  n
+mem_reg[5][1]             FD1S            lsi_10k         9.000000  n
+mem_reg[5][2]             FD1S            lsi_10k         9.000000  n
+mem_reg[5][3]             FD1S            lsi_10k         9.000000  n
+mem_reg[5][4]             FD1S            lsi_10k         9.000000  n
+mem_reg[5][5]             FD1S            lsi_10k         9.000000  n
+mem_reg[5][6]             FD1S            lsi_10k         9.000000  n
+mem_reg[5][7]             FD1S            lsi_10k         9.000000  n
+mem_reg[6][0]             FD1S            lsi_10k         9.000000  n
+mem_reg[6][1]             FD1S            lsi_10k         9.000000  n
+mem_reg[6][2]             FD1S            lsi_10k         9.000000  n
+mem_reg[6][3]             FD1S            lsi_10k         9.000000  n
+mem_reg[6][4]             FD1S            lsi_10k         9.000000  n
+mem_reg[6][5]             FD1S            lsi_10k         9.000000  n
+mem_reg[6][6]             FD1S            lsi_10k         9.000000  n
+mem_reg[6][7]             FD1S            lsi_10k         9.000000  n
+mem_reg[7][0]             FD1S            lsi_10k         9.000000  n
+mem_reg[7][1]             FD1S            lsi_10k         9.000000  n
+mem_reg[7][2]             FD1S            lsi_10k         9.000000  n
+mem_reg[7][3]             FD1S            lsi_10k         9.000000  n
+mem_reg[7][4]             FD1S            lsi_10k         9.000000  n
+mem_reg[7][5]             FD1S            lsi_10k         9.000000  n
+mem_reg[7][6]             FD1S            lsi_10k         9.000000  n
+mem_reg[7][7]             FD1S            lsi_10k         9.000000  n
+mem_reg[8][0]             FD1S            lsi_10k         9.000000  n
+mem_reg[8][1]             FD1S            lsi_10k         9.000000  n
+mem_reg[8][2]             FD1S            lsi_10k         9.000000  n
+mem_reg[8][3]             FD1S            lsi_10k         9.000000  n
+mem_reg[8][4]             FD1S            lsi_10k         9.000000  n
+mem_reg[8][5]             FD1S            lsi_10k         9.000000  n
+mem_reg[8][6]             FD1S            lsi_10k         9.000000  n
+mem_reg[8][7]             FD1S            lsi_10k         9.000000  n
+mem_reg[9][0]             FD1S            lsi_10k         9.000000  n
+mem_reg[9][1]             FD1S            lsi_10k         9.000000  n
+mem_reg[9][2]             FD1S            lsi_10k         9.000000  n
+mem_reg[9][3]             FD1S            lsi_10k         9.000000  n
+mem_reg[9][4]             FD1S            lsi_10k         9.000000  n
+mem_reg[9][5]             FD1S            lsi_10k         9.000000  n
+mem_reg[9][6]             FD1S            lsi_10k         9.000000  n
+mem_reg[9][7]             FD1S            lsi_10k         9.000000  n
+mem_reg[10][0]            FD1S            lsi_10k         9.000000  n
+mem_reg[10][1]            FD1S            lsi_10k         9.000000  n
+mem_reg[10][2]            FD1S            lsi_10k         9.000000  n
+mem_reg[10][3]            FD1S            lsi_10k         9.000000  n
+mem_reg[10][4]            FD1S            lsi_10k         9.000000  n
+mem_reg[10][5]            FD1S            lsi_10k         9.000000  n
+mem_reg[10][6]            FD1S            lsi_10k         9.000000  n
+mem_reg[10][7]            FD1S            lsi_10k         9.000000  n
+mem_reg[11][0]            FD1S            lsi_10k         9.000000  n
+mem_reg[11][1]            FD1S            lsi_10k         9.000000  n
+mem_reg[11][2]            FD1S            lsi_10k         9.000000  n
+mem_reg[11][3]            FD1S            lsi_10k         9.000000  n
+mem_reg[11][4]            FD1S            lsi_10k         9.000000  n
+mem_reg[11][5]            FD1S            lsi_10k         9.000000  n
+mem_reg[11][6]            FD1S            lsi_10k         9.000000  n
+mem_reg[11][7]            FD1S            lsi_10k         9.000000  n
+mem_reg[12][0]            FD1S            lsi_10k         9.000000  n
+mem_reg[12][1]            FD1S            lsi_10k         9.000000  n
+mem_reg[12][2]            FD1S            lsi_10k         9.000000  n
+mem_reg[12][3]            FD1S            lsi_10k         9.000000  n
+mem_reg[12][4]            FD1S            lsi_10k         9.000000  n
+mem_reg[12][5]            FD1S            lsi_10k         9.000000  n
+mem_reg[12][6]            FD1S            lsi_10k         9.000000  n
+mem_reg[12][7]            FD1S            lsi_10k         9.000000  n
+mem_reg[13][0]            FD1S            lsi_10k         9.000000  n
+mem_reg[13][1]            FD1S            lsi_10k         9.000000  n
+mem_reg[13][2]            FD1S            lsi_10k         9.000000  n
+mem_reg[13][3]            FD1S            lsi_10k         9.000000  n
+mem_reg[13][4]            FD1S            lsi_10k         9.000000  n
+mem_reg[13][5]            FD1S            lsi_10k         9.000000  n
+mem_reg[13][6]            FD1S            lsi_10k         9.000000  n
+mem_reg[13][7]            FD1S            lsi_10k         9.000000  n
+mem_reg[14][0]            FD1S            lsi_10k         9.000000  n
+mem_reg[14][1]            FD1S            lsi_10k         9.000000  n
+mem_reg[14][2]            FD1S            lsi_10k         9.000000  n
+mem_reg[14][3]            FD1S            lsi_10k         9.000000  n
+mem_reg[14][4]            FD1S            lsi_10k         9.000000  n
+mem_reg[14][5]            FD1S            lsi_10k         9.000000  n
+mem_reg[14][6]            FD1S            lsi_10k         9.000000  n
+mem_reg[14][7]            FD1S            lsi_10k         9.000000  n
+mem_reg[15][0]            FD1S            lsi_10k         9.000000  n
+mem_reg[15][1]            FD1S            lsi_10k         9.000000  n
+mem_reg[15][2]            FD1S            lsi_10k         9.000000  n
+mem_reg[15][3]            FD1S            lsi_10k         9.000000  n
+mem_reg[15][4]            FD1S            lsi_10k         9.000000  n
+mem_reg[15][5]            FD1S            lsi_10k         9.000000  n
+mem_reg[15][6]            FD1S            lsi_10k         9.000000  n
+mem_reg[15][7]            FD1S            lsi_10k         9.000000  n
+rd_ptr_reg[0]             FD2S            lsi_10k         10.000000 n
+rd_ptr_reg[1]             FD2S            lsi_10k         10.000000 n
+rd_ptr_reg[2]             FD2S            lsi_10k         10.000000 n
+rd_ptr_reg[3]             FD2S            lsi_10k         10.000000 n
+rd_ptr_reg[4]             FD2S            lsi_10k         10.000000 n
+wr_ptr_reg[0]             FD2S            lsi_10k         10.000000 n
+wr_ptr_reg[1]             FD2S            lsi_10k         10.000000 n
+wr_ptr_reg[2]             FD2S            lsi_10k         10.000000 n
+wr_ptr_reg[3]             FD2S            lsi_10k         10.000000 n
+wr_ptr_reg[4]             FD2S            lsi_10k         10.000000 n
+--------------------------------------------------------------------------------
+Total 451 cells                                           2030.000000
+1
