@@ -1,0 +1,15 @@
+       set_messages -level expert
+       set_atpg -verbose
+       read_netlist -library ./sim_lib/verilog_lib_combo.v
+      read_netlist -library ./sim_lib/verilog_lib_seq_udp.v
+       read_netlist ./../SCAN/outputs/fifo_scan.vg
+       run_build_model fifo
+       report_violations N20
+       set_drc ./../SCAN/outputs/fifo.spf
+      run_drc
+      add_faults -all
+      run_atpg -auto
+      write_patterns fifo_atpg.stil -format stil
+      write_patterns fifo_atpg_tb.v
+      report_patterns -summary
+      report_faults -summary
