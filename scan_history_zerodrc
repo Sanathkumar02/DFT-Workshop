@@ -1,0 +1,43 @@
+     set design_name fifo
+     set work_dir .
+       set target_library /home/bvrit/Downloads/lsi_10k.db
+       set_app_var target_library $target_library
+       set_app_var link_library "* $target_library"
+       exec rm -rf ./work
+       define_design_lib work -path ./work
+       exec mkdir -p ./work
+       define_design_lib work -path ./work
+      analyze -format verilog ./inputs/fifo.v
+      elaborate $design_name
+      current_design $design_name
+      link
+      check_design
+      compile -scan
+     write -format verilog     -hierarchy     -output ./outputs/fifo_prescan.vg
+      write -format ddc     -hierarchy     -output ./outputs/fifo_prescan.ddc
+      set_dft_signal     -view existing_dft     -type ScanClock     -port clk     -timing {45 55}
+      set_dft_signal     -view existing_dft     -type Reset     -port rst_n     -active_state 0
+      set_dft_signal     -view spec     -type ScanEnable     -port scan_en     -active_state 1
+      set_scan_configuration     -style multiplexed_flip_flop     -chain_count 1     -max_length 500
+      create_test_protocol
+      dft_drc
+      insert_dft
+      check_design
+      report_scan_path
+      report_dft_signal
+      write -format verilog     -hierarchy     -output ./outputs/fifo_scan.vg
+      write -format ddc     -hierarchy     -output ./outputs/fifo_scan.ddc
+      write_test_protocol     -output ./outputs/fifo.spf
+      redirect -file ./outputs/fifo_dft_drc.rpt {
+	    dft_drc
+	}
+      redirect -file ./outputs/fifo_scan_path.rpt {
+	    report_scan_path
+	}
+     redirect -file ./outputs/fifo_dft_signal.rpt {
+	    report_dft_signal
+	}
+    redirect -file ./outputs/fifo_cell_report.rpt {
+	    report_cell
+	}
+   start_gui
