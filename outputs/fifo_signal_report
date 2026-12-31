@@ -1,0 +1,72 @@
+ 
+****************************************
+Report : DFT signals
+Design : fifo
+Version: T-2022.03-SP5
+Date   : Thu Dec 31 04:39:58 2026
+****************************************
+
+========================================
+TEST MODE: all_dft
+VIEW     : Specification
+========================================
+Port               SignalType          Active    Hookup    Timing    Usage
+----------         ----------          ------    ------    ------    -----
+scan_en            ScanEnable          1         -         -         -
+
+========================================
+TEST MODE: Internal_scan
+VIEW     : Specification
+========================================
+Port               SignalType          Active    Hookup    Timing    Usage
+----------         ----------          ------    ------    ------    -----
+scan_en            ScanEnable          1         -         -         -
+
+========================================
+TEST MODE: Mission_mode
+VIEW     : Specification
+========================================
+Port               SignalType          Active    Hookup    Timing    Usage
+----------         ----------          ------    ------    ------    -----
+scan_en            ScanEnable          1         -         -         -
+
+ 
+****************************************
+Report : DFT signals
+Design : fifo
+Version: T-2022.03-SP5
+Date   : Thu Dec 31 04:39:58 2026
+****************************************
+
+========================================
+TEST MODE: all_dft
+VIEW     : Existing DFT
+========================================
+Port               SignalType          Active    Hookup    Timing    Usage
+----------         ----------          ------    ------    ------    -----
+clk                ScanMasterClock     1         -         P 100.0 R 45.0 F 55.0
+clk                MasterClock         1         -         P 100.0 R 45.0 F 55.0
+rst_n              Reset               0         -         P 100.0 R 55.0 F 45.0
+========================================
+TEST MODE: Internal_scan
+VIEW     : Existing DFT
+========================================
+Port               SignalType          Active    Hookup    Timing    Usage
+----------         ----------          ------    ------    ------    -----
+clk                ScanMasterClock     1         -         P 100.0 R 45.0 F 55.0
+clk                MasterClock         1         -         P 100.0 R 45.0 F 55.0
+rst_n              Reset               0         -         P 100.0 R 55.0 F 45.0
+data_out[7]        ScanDataOut         -         -
+test_si            ScanDataIn          -         -
+scan_en            ScanEnable          1         -
+========================================
+TEST MODE: Mission_mode
+VIEW     : Existing DFT
+========================================
+Port               SignalType          Active    Hookup    Timing    Usage
+----------         ----------          ------    ------    ------    -----
+clk                ScanMasterClock     1         -         P 100.0 R 45.0 F 55.0
+clk                MasterClock         1         -         P 100.0 R 45.0 F 55.0
+rst_n              Reset               0         -         P 100.0 R 55.0 F 45.0
+
+1
